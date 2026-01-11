@@ -1,0 +1,2 @@
+source /home/leandro/slinttry/build/bootloader/gdbinit/symbols
+source /home/leandro/slinttry/build/bootloader/gdbinit/connect

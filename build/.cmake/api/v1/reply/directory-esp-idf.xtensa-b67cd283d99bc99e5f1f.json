@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "esp-idf/xtensa",
+		"source" : "/home/leandro/.espressif/v5.5.2/esp-idf/components/xtensa"
+	}
+}
